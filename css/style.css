@@ -1,0 +1,107 @@
+:root {
+    --primary-color: #116a70;
+    --primary-color-rgb: 17, 106, 112;
+    --secondary-color: #21a7b2;
+    --secondary-color-rgb: 33, 167, 178;
+    --tertiary-color: #0e464a;
+    --tertiary-color-rgb: 14, 70, 74;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#bannerimg{
+    height: 100vh;
+    position: relative;
+}
+body{
+    background-image: url(./images/bg.jpg.webp);
+    color: #1a2f33;
+    font-size: 18px;
+    font-weight: 300;
+    font-family: "Josefin Sans", sans-serif;
+    background-size: 100%;
+    background-attachment: fixed;
+    position: relative;
+    top: 0;
+    height: 100vh;
+}
+#bannerimg img{
+    width: 100%;
+    height: 50vh;
+    position: absolute;
+    top:0;
+    left: 0;
+    z-index: 1;
+    display: block;
+}
+.container{
+    display: flex;
+    justify-content: space-evenly;
+}
+.header-logo img{
+    width: 85px;
+    height: 80px;
+}
+#mainmenu > li {
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+#mainmenu  > ul{
+    display: flex;
+    justify-content:center;
+    position:sticky;
+    left:0;
+    top: 15px;
+    right:10px;
+    cursor: default;
+    z-index:2;
+    height: 70px;
+    padding: 0;
+    margin:10px;
+    background-color: white;
+    border-radius: 20px;
+}
+#mainmenu ul li{
+    list-style: none;
+    margin-top: 18px;
+}
+#mainmenu ul li a{
+    font-family: var(--title-font), Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    color: black;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+#mainmenu a:hover{
+    border-bottom: 2px solid #f39c12;
+}
+.dropdown{
+    position: relative;
+    width: 280px;
+   height: 250px;
+}
+.dropdown-menu {
+   position: absolute;
+   padding:15px;
+   top: 60px;
+   list-style: none;
+   left: 0;
+   visibility: hidden;
+   opacity: 0;
+   flex-direction: column;
+   background-color:#f39c12;
+}
+.dropdown-menu li a{
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+.dropdown:hover .dropdown-menu{
+    opacity: 1;
+    visibility: visible;
+    top: 60px;
+}
